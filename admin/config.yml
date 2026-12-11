@@ -1,0 +1,76 @@
+backend:
+  name: github
+  repo: malnabih/malnabih.github.io
+  branch: main
+
+site_url: https://malnabih.github.io
+locale: en
+media_folder: assets/uploads
+public_folder: /assets/uploads
+
+collections:
+  - name: content
+    label: Site Content
+    files:
+      - name: info
+        label: Profile & Contact
+        file: content/site.json
+        format: json
+        fields:
+          - { name: name_en, label: "Name (English)", widget: string, required: false }
+          - { name: name_ar, label: "Name (Arabic)", widget: string, required: false }
+          - { name: tagline_en, label: "Tagline (English)", widget: string, required: false }
+          - { name: tagline_ar, label: "Tagline (Arabic)", widget: string, required: false }
+          - { name: about_en, label: "About (English)", widget: text, required: false }
+          - { name: about_ar, label: "About (Arabic)", widget: text, required: false }
+          - { name: email, label: "Contact email", widget: string, required: false }
+          - { name: whatsapp, label: "WhatsApp number (international format, digits only)", widget: string, required: false }
+          - { name: github, label: "GitHub profile URL", widget: string, required: false }
+          - { name: photo, label: "Photo (optional)", widget: image, required: false }
+
+      - name: services
+        label: Services
+        file: content/services.json
+        format: json
+        fields:
+          - name: services
+            label: Services
+            widget: list
+            fields:
+              - { name: title_en, label: "Title (English)", widget: string }
+              - { name: title_ar, label: "Title (Arabic)", widget: string, required: false }
+              - { name: description_en, label: "Description (English)", widget: text, required: false }
+              - { name: description_ar, label: "Description (Arabic)", widget: text, required: false }
+
+      - name: projects
+        label: Projects
+        file: content/projects.json
+        format: json
+        fields:
+          - name: projects
+            label: Projects
+            widget: list
+            fields:
+              - { name: title_en, label: "Title (English)", widget: string }
+              - { name: title_ar, label: "Title (Arabic)", widget: string, required: false }
+              - { name: summary_en, label: "Summary (English)", widget: text }
+              - { name: summary_ar, label: "Summary (Arabic)", widget: text, required: false }
+              - { name: tags, label: Tags, widget: list, field: { name: tag, label: Tag, widget: string }, required: false }
+              - { name: link, label: "Project link (optional)", widget: string, required: false }
+              - { name: image, label: "Image (optional)", widget: image, required: false }
+
+      - name: courses
+        label: Courses
+        file: content/courses.json
+        format: json
+        fields:
+          - name: courses
+            label: Courses
+            widget: list
+            fields:
+              - { name: title_en, label: "Title (English)", widget: string }
+              - { name: title_ar, label: "Title (Arabic)", widget: string, required: false }
+              - { name: provider, label: Provider, widget: string, required: false }
+              - { name: description_en, label: "Description (English)", widget: text, required: false }
+              - { name: description_ar, label: "Description (Arabic)", widget: text, required: false }
+              - { name: link, label: "Certificate link (optional)", widget: string, required: false }
