@@ -1,0 +1,28 @@
+{
+  "services": [
+    {
+      "title_en": "Management Systems",
+      "title_ar": "أنظمة الإدارة",
+      "description_en": "A complete Google Sheets system to run your business: inventory, clients, suppliers, tasks, and daily operations in one organized place.",
+      "description_ar": "نظام جوجل شيت متكامل لإدارة عملك: المخزون والعملاء والموردون والمهام والعمليات اليومية في مكان واحد منظم."
+    },
+    {
+      "title_en": "Accounting Systems",
+      "title_ar": "أنظمة المحاسبة",
+      "description_en": "Income, expenses, invoices, and balances tracked automatically in Google Sheets, with clear totals you can trust.",
+      "description_ar": "تتبع تلقائي للإيرادات والمصروفات والفواتير والأرصدة في جوجل شيت، مع مجاميع واضحة يمكنك الاعتماد عليها."
+    },
+    {
+      "title_en": "Reports & Dashboards",
+      "title_ar": "التقارير ولوحات المتابعة",
+      "description_en": "Automatic reports and dashboards that turn your raw numbers into a clear picture, ready whenever you need it.",
+      "description_ar": "تقارير ولوحات متابعة تلقائية تحوّل أرقامك الخام إلى صورة واضحة، جاهزة متى احتجتها."
+    },
+    {
+      "title_en": "Automation",
+      "title_ar": "الأتمتة",
+      "description_en": "Formulas, scripts, and connected sheets that eliminate repetitive manual work and reduce errors.",
+      "description_ar": "معادلات وسكربتات وجداول مترابطة تلغي العمل اليدوي المتكرر وتقلل الأخطاء."
+    }
+  ]
+}
