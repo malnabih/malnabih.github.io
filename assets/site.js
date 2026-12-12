@@ -55,12 +55,46 @@
     setTextOrHide('hero-name', pick(site, 'name'));
     setTextOrHide('hero-tagline', pick(site, 'tagline'));
     setTextOrHide('hero-about', pick(site, 'about'));
+    var cred = document.getElementById('hero-credential');
+    var credText = pick(site, 'credential');
+    var collegeName = pick(site, 'college');
+    var collegeUrl = site['college_url_' + state.lang] || site['college_url_' + other()] || '';
+    cred.innerHTML = '';
+    if (credText) {
+      if (site.diploma_url && String(site.diploma_url).trim()) {
+        var dl = document.createElement('a');
+        dl.href = site.diploma_url;
+        dl.target = '_blank';
+        dl.rel = 'noopener';
+        dl.textContent = credText;
+        cred.appendChild(dl);
+      } else {
+        cred.appendChild(document.createTextNode(credText));
+      }
+      if (collegeName) {
+        cred.appendChild(document.createTextNode(' - '));
+        if (collegeUrl) {
+          var cl = document.createElement('a');
+          cl.href = collegeUrl;
+          cl.target = '_blank';
+          cl.rel = 'noopener';
+          cl.textContent = collegeName;
+          cred.appendChild(cl);
+        } else {
+          cred.appendChild(document.createTextNode(collegeName));
+        }
+      }
+      cred.hidden = false;
+    } else {
+      cred.hidden = true;
+    }
 
     var wrap = document.getElementById('contact-links');
     wrap.innerHTML = '';
     var links = [];
     if (site.email) links.push({ href: 'mailto:' + site.email, label: state.lang === 'ar' ? 'البريد الإلكتروني' : 'Email' });
     if (site.whatsapp) links.push({ href: 'https://wa.me/' + String(site.whatsapp).replace(/[^0-9]/g, ''), label: state.lang === 'ar' ? 'واتساب' : 'WhatsApp' });
+    if (site.telegram) links.push({ href: 'https://t.me/' + String(site.telegram).replace(/^@/, ''), label: state.lang === 'ar' ? 'تيليجرام' : 'Telegram' });
     if (site.github) links.push({ href: site.github, label: 'GitHub' });
     links.forEach(function (l) {
       var a = document.createElement('a');
@@ -186,7 +220,7 @@
     renderServices(content.services);
     renderProjects(content.projects);
     renderCourses(content.courses);
-    var hasContact = content.site.email || content.site.whatsapp || content.site.github;
+    var hasContact = content.site.email || content.site.whatsapp || content.site.telegram || content.site.github;
     hideIfEmpty('contact', !hasContact);
   }
 
