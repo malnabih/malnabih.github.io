@@ -23,8 +23,16 @@ collections:
           - { name: tagline_ar, label: "Tagline (Arabic)", widget: string, required: false }
           - { name: about_en, label: "About (English)", widget: text, required: false }
           - { name: about_ar, label: "About (Arabic)", widget: text, required: false }
+          - { name: credential_en, label: "Credential line (English)", widget: string, required: false }
+          - { name: credential_ar, label: "Credential line (Arabic)", widget: string, required: false }
+          - { name: college_en, label: "College name (English)", widget: string, required: false }
+          - { name: college_ar, label: "College name (Arabic)", widget: string, required: false }
+          - { name: college_url_en, label: "College link (English site)", widget: string, required: false }
+          - { name: college_url_ar, label: "College link (Arabic site)", widget: string, required: false }
+          - { name: diploma_url, label: "Diploma certificate link (optional, e.g. assets/diploma.jpg)", widget: string, required: false }
           - { name: email, label: "Contact email", widget: string, required: false }
           - { name: whatsapp, label: "WhatsApp number (international format, digits only)", widget: string, required: false }
+          - { name: telegram, label: "Telegram username (without @)", widget: string, required: false }
           - { name: github, label: "GitHub profile URL", widget: string, required: false }
           - { name: photo, label: "Photo (optional)", widget: image, required: false }
 
