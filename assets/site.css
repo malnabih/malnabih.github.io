@@ -73,10 +73,22 @@ html[dir="rtl"] body {
   color: var(--accent);
   font-weight: 600;
   letter-spacing: 0.03em;
-  margin-bottom: 0.75rem;
+  margin-bottom: 1rem;
 }
-.hero-name { font-size: 2.6rem; margin-bottom: 1rem; }
+.hero-name { font-size: 2.6rem; margin-bottom: 0.5rem; }
 .hero-about { color: var(--muted); font-size: 1.1rem; }
+.hero-credential {
+  color: var(--accent);
+  font-size: 0.9rem;
+  margin-top: 0.9rem;
+  opacity: 0.85;
+}
+.hero-credential a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px dotted var(--accent);
+}
+.hero-credential a:hover { border-bottom-style: solid; }
 
 /* Sections */
 .section {
