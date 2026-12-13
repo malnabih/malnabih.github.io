@@ -1,16 +1,22 @@
 {
-  "services": [
-    {
-      "title_en": "Management Systems",
-      "title_ar": "أنظمة الإدارة",
-      "description_en": "A complete Google Sheets system to run your business: inventory, clients, suppliers, tasks, and daily operations in one organized place.",
-      "description_ar": "نظام جوجل شيت متكامل لإدارة عملك: المخزون والعملاء والموردون والمهام والعمليات اليومية في مكان واحد منظم."
-    },
-    {
-      "title_en": "Web Scraping & Data Extraction",
-      "title_ar": "استخراج البيانات من المواقع",
-      "description_en": "I collect public data from websites that allow it, clean it, and deliver it organized in Google Sheets or Excel, ready to use.",
-      "description_ar": "أجمع البيانات العامة من المواقع التي تسمح بذلك، وأنظّفها وأسلّمها مرتبة في جوجل شيت أو إكسل، جاهزة للاستخدام."
-    }
-  ]
+ "services": [
+ {
+ "title_en": "Web Scraping & Data Extraction",
+ "title_ar": "استخراج البيانات من المواقع",
+ "description_en": "I collect public data from websites that allow it, clean it, and deliver it organized in Google Sheets or Excel, ready to use.",
+ "description_ar": "أجمع البيانات العامة من المواقع التي تسمح بذلك، وأنظّفها وأسلّمها مرتبة في جوجل شيت أو إكسل، جاهزة للاستخدام."
+ },
+ {
+ "title_en": "Telegram Bots",
+ "title_ar": "بوتات تيليغرام",
+ "description_en": "I build custom Telegram bots in Python. Send a keyword to the bot and get matching results from the data sources you choose.",
+ "description_ar": "ببني بوتات تيليغرام بلغة Python. بتبعت كلمة بحث للبوت وبيرجعلك النتائج المطابقة من مصادر البيانات اللي بتختارها."
+ },
+ {
+ "title_en": "Management Systems",
+ "title_ar": "أنظمة الإدارة",
+ "description_en": "A complete Google Sheets system to run your business: inventory, clients, suppliers, tasks, and daily operations in one organized place.",
+ "description_ar": "نظام جوجل شيت متكامل لإدارة عملك: المخزون والعملاء والموردون والمهام والعمليات اليومية في مكان واحد منظم."
+ }
+ ]
 }
